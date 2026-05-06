@@ -1,0 +1,79 @@
+.mainContainer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.imgContainer {
+    flex-shrink: 0;
+}
+
+.imgContainer img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #4caf50;
+}
+
+.descContainer {
+    flex: 1;
+}
+
+.desc {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.userName {
+    font-size: 20px;
+    font-weight: bold;
+    color: #333;
+}
+
+.gender,
+.email,
+.phone,
+.dob,
+.address {
+    font-size: 14px;
+    color: #555;
+}
+
+.email {
+    color: #0077cc;
+    word-break: break-all;
+}
+
+.address {
+    line-height: 1.4;
+}
+
+.disclaimer p {
+    color: white;
+    font-family: monospace;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .mainContainer {
+        display: block;
+        max-width: 300px;
+    }
+
+    .disclaimer {
+        position: relative;
+    }
+
+    .disclaimer .reloadBtn {
+        margin-top: 25px;
+    }
+}
